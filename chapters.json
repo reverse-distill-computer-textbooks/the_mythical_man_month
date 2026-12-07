@@ -1,0 +1,97 @@
+[
+  {
+    "title": "01 · The Tar Pit",
+    "file": "chapters/01.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "02 · The Mythical Man-Month",
+    "file": "chapters/02.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "03 · The Surgical Team",
+    "file": "chapters/03.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "04 · Aristocracy, Democracy, and System Design",
+    "file": "chapters/04.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "05 · The Second-System Effect",
+    "file": "chapters/05.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "06 · Passing the Word",
+    "file": "chapters/06.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "07 · Why Did the Tower of Babel Fail?",
+    "file": "chapters/07.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "08 · Calling the Shot",
+    "file": "chapters/08.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "09 · Ten Pounds in a Five-Pound Sack",
+    "file": "chapters/09.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "10 · The Documentary Hypothesis",
+    "file": "chapters/10.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "11 · Plan to Throw One Away",
+    "file": "chapters/11.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "12 · Sharp Tools",
+    "file": "chapters/12.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "13 · The Whole and the Parts",
+    "file": "chapters/13.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "14 · Hatching a Catastrophe",
+    "file": "chapters/14.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "15 · The Other Face",
+    "file": "chapters/15.md",
+    "part": "Original essays (1975)"
+  },
+  {
+    "title": "16 · No Silver Bullet: Essence and Accident in Software Engineering",
+    "file": "chapters/16.md",
+    "part": "Anniversary additions (1995)"
+  },
+  {
+    "title": "17 · “No Silver Bullet” Refired",
+    "file": "chapters/17.md",
+    "part": "Anniversary additions (1995)"
+  },
+  {
+    "title": "18 · Propositions of The Mythical Man-Month: True or False?",
+    "file": "chapters/18.md",
+    "part": "Anniversary additions (1995)"
+  },
+  {
+    "title": "19 · The Mythical Man-Month after 20 Years",
+    "file": "chapters/19.md",
+    "part": "Anniversary additions (1995)"
+  }
+]
